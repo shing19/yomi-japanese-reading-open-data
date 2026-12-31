@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: Please cite this data set, and credit the original sources of the JLPT and Unihan files.
+title: Yomi Japanese Reading Open Data
+type: dataset
+version: 1.0.0
+date-released: "2027-01-01"
+authors:
+  - name: Yomi
+    website: https://yomi.shing19.cc
+url: https://yomi.shing19.cc/open-data
+repository-code: https://github.com/shing19/yomi-japanese-reading-open-data
+abstract: >-
+  JLPT N5-N1 vocabulary with readings (community lists, not official), a benchmark of 227 sentences for
+  jukujikun, dates, counters and other hard Japanese readings with an IPADIC baseline, and the Vietnamese
+  readings of 8,306 Han characters from Unihan. Each file has its own license; see LICENSE.
+keywords:
+  - Japanese
+  - furigana
+  - JLPT
+  - jukujikun
+  - counters
+  - tokenizer benchmark
+  - Unihan

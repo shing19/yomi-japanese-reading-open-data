@@ -1,0 +1,228 @@
+# category	sentence, target in [brackets]	expected reading	also accepted	found in
+jukujikun	[明日]は早く起きる。	あした	あす,みょうにち	JMdict
+jukujikun	[昨日]、駅で先生に会った。	きのう	さくじつ	JMdict
+jukujikun	[今日]は風が強い。	きょう		JMdict
+jukujikun	[今朝]はパンを食べた。	けさ		JMdict
+jukujikun	[今年]の夏は暑かった。	ことし		JMdict
+jukujikun	[大人]になったら旅に出たい。	おとな		JMdict
+jukujikun	[一人]で映画を見た。	ひとり		JMdict
+jukujikun	[二人]で部屋を片付けた。	ふたり		JMdict
+jukujikun	妹は料理が[上手]だ。	じょうず		JMdict
+jukujikun	兄は歌が[下手]だ。	へた		JMdict
+jukujikun	庭で[紅葉]を拾った。	もみじ	こうよう	JMdict
+jukujikun	[梅雨]が明けた。	つゆ	ばいう	JMdict
+jukujikun	[五月雨]の音を聞く。	さみだれ		JMdict
+jukujikun	[時雨]が通り過ぎた。	しぐれ		JMdict
+jukujikun	[吹雪]で電車が止まった。	ふぶき		JMdict
+jukujikun	[雪崩]に注意する。	なだれ		JMdict
+jukujikun	[田舎]の祖母を訪ねる。	いなか		JMdict
+jukujikun	[土産]に菓子を買った。	みやげ		JMdict
+jukujikun	[眼鏡]を忘れた。	めがね		JMdict
+jukujikun	[時計]が止まっている。	とけい		JMdict
+jukujikun	[果物]を切って出す。	くだもの		JMdict
+jukujikun	[八百屋]で葱を買う。	やおや		JMdict
+jukujikun	[部屋]を掃除する。	へや		JMdict
+jukujikun	[浴衣]で花火を見る。	ゆかた		JMdict
+jukujikun	[足袋]を履く。	たび		JMdict
+jukujikun	[草履]を脱ぐ。	ぞうり		JMdict
+jukujikun	[相撲]を見に行く。	すもう		JMdict
+jukujikun	[神楽]を舞う。	かぐら		JMdict
+jukujikun	[笑顔]で迎える。	えがお		JMdict
+jukujikun	[真面目]に働く。	まじめ		JMdict
+jukujikun	耳まで[真っ赤]になる。	まっか		JMdict
+jukujikun	海が[真っ青]だ。	まっさお		JMdict
+jukujikun	[木綿]の布を選ぶ。	もめん		JMdict
+jukujikun	[竹刀]を握る。	しない		JMdict
+jukujikun	[太刀]を飾る。	たち		JMdict
+jukujikun	[海苔]を炙る。	のり		JMdict
+jukujikun	[海老]を茹でる。	えび		JMdict
+jukujikun	[小豆]を煮る。	あずき		JMdict
+jukujikun	[大和]の歴史を学ぶ。	やまと		JMdict
+jukujikun	[雑魚]が網にかかる。	ざこ		
+jukujikun	[玄人]の仕事だ。	くろうと		JMdict
+jukujikun	[素人]にもできる。	しろうと		JMdict
+jukujikun	[仲人]を頼む。	なこうど		JMdict
+jukujikun	[若人]が集まる。	わこうど		JMdict
+jukujikun	[息子]が帰ってきた。	むすこ		JMdict
+jukujikun	[叔父]に手紙を書く。	おじ		JMdict
+jukujikun	[叔母]は医者だ。	おば		JMdict
+jukujikun	[乳母]に育てられた。	うば	めのと	JMdict
+jukujikun	[行方]が分からない。	ゆくえ		JMdict
+jukujikun	[名残]を惜しむ。	なごり		JMdict
+jukujikun	[意気地]がない。	いくじ		JMdict
+jukujikun	[風邪]をひいた。	かぜ		JMdict
+jukujikun	[白髪]が増えた。	しらが	はくはつ	JMdict
+jukujikun	[為替]の動きを見る。	かわせ		JMdict
+jukujikun	[砂利]を敷く。	じゃり		JMdict
+jukujikun	[芝生]に座る。	しばふ		JMdict
+jukujikun	[最寄り]の駅まで歩く。	もより		JMdict
+jukujikun	[心地よい]風だ。	ここちよい		JMdict
+jukujikun	[波止場]で船を待つ。	はとば		JMdict
+jukujikun	[桟敷]から芝居を見る。	さじき		JMdict
+jukujikun	[数珠]を手に持つ。	じゅず		JMdict
+jukujikun	[硫黄]の匂いがする。	いおう		JMdict
+jukujikun	[鍛冶]の技を習う。	かじ		
+jukujikun	[凸凹]の道を走る。	でこぼこ		JMdict
+jukujikun	[日和]に恵まれた。	ひより		JMdict
+jukujikun	[二十歳]になった。	はたち	にじゅっさい,にじっさい	
+date	毎月[一日]に家賃を払う。	ついたち		JMdict
+date	四月[一日]に入社した。	ついたち		JMdict
+date	三月[二日]に会う。	ふつか		JMdict
+date	三月[三日]に会う。	みっか		JMdict
+date	五月[四日]に会う。	よっか		JMdict
+date	五月[五日]は休みだ。	いつか		JMdict
+date	六月[六日]に会う。	むいか		JMdict
+date	七月[七日]は七夕だ。	なのか	なぬか	JMdict
+date	八月[八日]に会う。	ようか		JMdict
+date	九月[九日]に会う。	ここのか		JMdict
+date	十月[十日]に会う。	とおか		JMdict
+date	三月[十四日]に会う。	じゅうよっか		JMdict
+date	六月[十九日]に会う。	じゅうくにち		JMdict
+date	六月[二十日]に会う。	はつか		JMdict
+date	六月[二十四日]に会う。	にじゅうよっか		JMdict
+date	[四月]に入学する。	しがつ		JMdict
+date	[七月]に引っ越す。	しちがつ		JMdict
+date	[九月]に帰国する。	くがつ		JMdict
+date	[4月]に入学する。	しがつ		JMdict
+date	[7月]に引っ越す。	しちがつ		JMdict
+date	[9月]に帰国する。	くがつ		JMdict
+date	3月[1日]に始まる。	ついたち		JMdict
+date	3月[2日]に始まる。	ふつか		JMdict
+date	3月[5日]に始まる。	いつか		JMdict
+date	3月[8日]に始まる。	ようか		JMdict
+date	3月[10日]に始まる。	とおか		JMdict
+date	3月[14日]に始まる。	じゅうよっか		JMdict
+date	3月[20日]に始まる。	はつか		JMdict
+date	3月[24日]に始まる。	にじゅうよっか		JMdict
+date	[2026年]の予定を立てる。	にせんにじゅうろくねん		
+time	[四時]に起きる。	よじ		JMdict
+time	[七時]に起きる。	しちじ		JMdict
+time	[九時]に寝る。	くじ		
+time	[4時]に起きる。	よじ		JMdict
+time	[7時]に起きる。	しちじ		JMdict
+time	[9時]に寝る。	くじ		
+time	[14時]に出発する。	じゅうよじ		
+time	[19時]に出発する。	じゅうくじ		
+time	九時[一分]に着いた。	いっぷん		
+time	九時[三分]に着いた。	さんぷん		
+time	九時[四分]に着いた。	よんぷん		
+time	九時[六分]に着いた。	ろっぷん		
+time	九時[八分]に着いた。	はっぷん	はちふん	
+time	九時[十分]に着いた。	じゅっぷん	じっぷん	
+time	9時[1分]に着いた。	いっぷん		
+time	9時[3分]に着いた。	さんぷん		
+time	9時[5分]に着いた。	ごふん		
+time	9時[6分]に着いた。	ろっぷん		
+time	9時[10分]に着いた。	じゅっぷん	じっぷん	
+time	9時[20分]に着いた。	にじゅっぷん	にじっぷん	
+time	[一週間]休む。	いっしゅうかん		JMdict
+time	[八週間]続ける。	はっしゅうかん	はちしゅうかん	
+time	[三か月]かかる。	さんかげつ		
+time	[六か月]かかる。	ろっかげつ		
+counter	鉛筆を[一本]借りる。	いっぽん		JMdict
+counter	鉛筆を[二本]借りる。	にほん		
+counter	鉛筆を[三本]借りる。	さんぼん		JMdict
+counter	鉛筆を[六本]借りる。	ろっぽん		
+counter	鉛筆を[八本]借りる。	はっぽん	はちほん	
+counter	鉛筆を[十本]借りる。	じゅっぽん	じっぽん	
+counter	鉛筆を[1本]借りる。	いっぽん		JMdict
+counter	鉛筆を[3本]借りる。	さんぼん		JMdict
+counter	鉛筆を[11本]借りる。	じゅういっぽん		
+counter	猫が[一匹]いる。	いっぴき		JMdict
+counter	猫が[三匹]いる。	さんびき		
+counter	猫が[六匹]いる。	ろっぴき		
+counter	猫が[3匹]いる。	さんびき		
+counter	猫が[10匹]いる。	じゅっぴき	じっぴき	
+counter	水を[一杯]飲む。	いっぱい		JMdict
+counter	水を[三杯]飲む。	さんばい		
+counter	水を[2杯]飲む。	にはい		
+counter	水を[3杯]飲む。	さんばい		
+counter	客が[三人]来た。	さんにん		JMdict
+counter	客が[四人]来た。	よにん		JMdict
+counter	客が[七人]来た。	しちにん	ななにん	
+counter	客が[1人]来た。	ひとり		JMdict
+counter	客が[2人]来た。	ふたり		JMdict
+counter	客が[4人]来た。	よにん		JMdict
+counter	客が[14人]来た。	じゅうよにん		
+counter	本を[一冊]読む。	いっさつ		JMdict
+counter	本を[八冊]読む。	はっさつ	はちさつ	
+counter	本を[3冊]読む。	さんさつ		
+counter	娘は[一歳]だ。	いっさい		
+counter	娘は[八歳]だ。	はっさい	はちさい	
+counter	娘は[8歳]だ。	はっさい	はちさい	
+counter	娘は[20歳]だ。	はたち	にじゅっさい,にじっさい	
+counter	会場は[三階]だ。	さんがい	さんかい	
+counter	会場は[六階]だ。	ろっかい		
+counter	会場は[3階]だ。	さんがい	さんかい	
+counter	会場は[8階]だ。	はっかい	はちかい	
+counter	[一回]だけ試す。	いっかい		JMdict
+counter	[六回]試す。	ろっかい		
+counter	[10回]試す。	じゅっかい	じっかい	
+counter	卵を[一個]割る。	いっこ		JMdict
+counter	卵を[六個]割る。	ろっこ		
+counter	卵を[6個]割る。	ろっこ		
+counter	箱を[一つ]選ぶ。	ひとつ		JMdict
+counter	箱を[八つ]選ぶ。	やっつ		JMdict
+counter	箱を[3つ]選ぶ。	みっつ		JMdict
+counter	箱を[5つ]選ぶ。	いつつ		JMdict
+counter	紙を[四枚]使う。	よんまい		
+counter	紙を[4枚]使う。	よんまい		
+large_number	[三百]を足す。	さんびゃく		JMdict
+large_number	[六百]を足す。	ろっぴゃく		
+large_number	[八百]を足す。	はっぴゃく		
+large_number	[三千]を足す。	さんぜん		JMdict
+large_number	[八千]を足す。	はっせん		
+large_number	[二千三百]を足す。	にせんさんびゃく		
+large_number	[三千八百]を足す。	さんぜんはっぴゃく		
+large_number	[三百円]を払う。	さんびゃくえん		
+large_number	[八百円]を払う。	はっぴゃくえん		
+large_number	[三千円]を払う。	さんぜんえん		
+large_number	[300円]を払う。	さんびゃくえん		
+large_number	[600円]を払う。	ろっぴゃくえん		
+large_number	[3000円]を払う。	さんぜんえん		
+large_number	[8000円]を払う。	はっせんえん		
+large_number	[三百人]が並ぶ。	さんびゃくにん		
+large_number	[何百]もの星が見える。	なんびゃく		JMdict
+chu_or_ju	[一日中]本を読んでいた。	いちにちじゅう		JMdict
+chu_or_ju	この島は[一年中]暖かい。	いちねんじゅう		JMdict
+chu_or_ju	[一晩中]起きていた。	ひとばんじゅう		JMdict
+chu_or_ju	[世界中]を旅する。	せかいじゅう		JMdict
+chu_or_ju	[今日中]に返事をする。	きょうじゅう		
+chu_or_ju	[今年中]に終わらせる。	ことしじゅう		
+chu_or_ju	[体中]が痛い。	からだじゅう		
+chu_or_ju	[部屋中]を探した。	へやじゅう		
+chu_or_ju	[午前中]に着く。	ごぜんちゅう		JMdict
+chu_or_ju	[今週中]に返事をする。	こんしゅうちゅう		
+chu_or_ju	[来週中]に返事をする。	らいしゅうちゅう		
+chu_or_ju	[会議中]は静かにする。	かいぎちゅう		
+chu_or_ju	[仕事中]に電話が鳴った。	しごとちゅう		JMdict
+context	駅で[十分]待つ。	じゅっぷん	じっぷん	
+context	電車が[十分]遅れる。	じゅっぷん	じっぷん	
+context	それで[十分]だ。	じゅうぶん		JMdict
+context	時間は[十分]にある。	じゅうぶん		JMdict
+context	寝ている[間]に雪が積もった。	あいだ		JMdict
+context	長い[間]会っていない。	あいだ		JMdict
+context	駅と学校の[間]に川がある。	あいだ		JMdict
+context	[間もなく]始まる。	まもなく		JMdict
+context	電車に[間に合っ]た。	まにあっ		JMdict
+context	知らない[間]に眠っていた。	ま		JMdict
+context	雨が[降り]そうだ。	ふり		JMdict
+context	雪が[降り続く]。	ふりつづく		
+context	次の駅で[降り]ます。	おり		
+context	階段を[降り]て外へ出る。	おり		
+context	[何]を食べますか。	なに		JMdict
+context	これは[何]ですか。	なん		JMdict
+context	[何人]来ますか。	なんにん		JMdict
+context	[他]の店を探す。	ほか	た	JMdict
+context	食事の[後]で散歩する。	あと	のち	JMdict
+context	祖母は[後ろ]の席にいる。	うしろ		JMdict
+context	冷たい[風]が吹く。	かぜ		JMdict
+context	[大勢]の人が並ぶ。	おおぜい		JMdict
+context	[人気]のない夜道を歩く。	ひとけ		
+context	[人気]のある店に並ぶ。	にんき		JMdict
+context	[辛い]カレーを食べる。	からい		JMdict
+context	別れは[辛い]。	つらい		JMdict
+context	公園へ[行った]。	いった		
+context	調査を[行った]。	おこなった		
+context	[市場]で魚を買う。	いちば		JMdict
+context	株式[市場]が動く。	しじょう		JMdict

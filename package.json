@@ -1,0 +1,15 @@
+{
+  "name": "yomi-japanese-reading-open-data",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Rebuild the data files and rerun the IPADIC baseline.",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "benchmark": "node scripts/benchmark.mjs",
+    "check": "node scripts/build.mjs --check && node scripts/benchmark.mjs --check"
+  },
+  "dependencies": {
+    "lindera-wasm-ipadic-nodejs": "2.3.4"
+  }
+}

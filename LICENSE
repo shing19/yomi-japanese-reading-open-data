@@ -1,0 +1,37 @@
+Each file has its own license. The full texts are in LICENSES/.
+
+data/jlpt_n5_n1_vocabulary_8113.csv, .json
+    Creative Commons Attribution-ShareAlike 4.0 International (LICENSES/CC-BY-SA-4.0.txt)
+    (c) Stephen Kraus 2021-2025, https://github.com/stephenmk/yomitan-jlpt-vocab, release 2025.08.01.0.
+    Based on the JLPT Resources of Jonathan Waller, http://www.tanos.co.uk/jlpt/, used there under a
+    Creative Commons BY license, with spellings checked against JMdict (https://www.edrdg.org/), the
+    property of the Electronic Dictionary Research and Development Group, used under the Group's licence.
+    Changed by Yomi: converted to a table, sorted by level, column reading_hiragana added.
+    If you share a changed version of these files, it must be under the same license.
+
+data/unihan_kvietnamese_readings_8306.csv, .json
+    Unicode License v3 (LICENSES/Unicode-3.0.txt)
+    Copyright (c) 1991-2026 Unicode, Inc. From Unihan_Readings.txt, Unicode 18.0.0.
+    Changed by Yomi: one field extracted, column character added.
+
+data/benchmark_source.tsv
+data/jukujikun_and_counters_benchmark.csv, .json
+    Creative Commons Attribution 4.0 International (LICENSES/CC-BY-4.0.txt)
+    (c) 2027 Yomi, https://yomi.shing19.cc
+    The column ipadic_reading is output of a tokenizer that uses the IPADIC dictionary, Copyright 2000-2003
+    Nara Institute of Science and Technology. Its notice is in LICENSES/IPADIC.txt.
+    The column reading_found_in records whether JMdict lists the same word and reading. JMdict is the
+    property of the Electronic Dictionary Research and Development Group. No JMdict entries are included.
+
+README.md, CITATION.cff, notes/
+    Creative Commons Attribution 4.0 International (LICENSES/CC-BY-4.0.txt)
+    (c) 2027 Yomi, https://yomi.shing19.cc
+    The notes give counts made from UniDic 2.1.2, Copyright (c) 2011-2013, The UniDic Consortium, used under
+    the BSD License (LICENSES/UniDic-BSD-3-Clause.txt). No UniDic entries are included.
+
+scripts/, package.json, package-lock.json
+    MIT License (LICENSES/MIT.txt)
+    (c) 2027 Yomi, https://yomi.shing19.cc
+
+JLPT is a trademark of its owners. This project is not connected with the organizations that run the test,
+with Unicode, Inc., or with the authors of the sources above.
