@@ -3,6 +3,7 @@ message: Please cite this data set, and credit the original sources of the JLPT 
 title: Yomi Japanese Reading Open Data
 type: dataset
 version: 1.0.0
+doi: "10.5281/zenodo.25849316"
 date-released: "2027-01-01"
 authors:
   - name: Yomi

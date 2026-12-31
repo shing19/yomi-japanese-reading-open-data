@@ -12,6 +12,8 @@ Three data sets for people who build tools that read Japanese text, and one page
 The files come from work on [Yomi](https://yomi.shing19.cc/en/), a browser extension that shows furigana on Japanese web pages.
 Project page: <https://yomi.shing19.cc/open-data>. To see readings for your own text, use the [furigana converter](https://yomi.shing19.cc/en/furigana-converter).
 
+The same files are on [Zenodo](https://zenodo.org/records/25849316) and [Kaggle](https://www.kaggle.com/datasets/shing19/yomi-japanese-reading-open-data-jlpt-and-jukujikun).
+
 All files are UTF-8. CSV files have a header row; JSON files are arrays of objects with the same fields.
 
 ## JLPT N5–N1 vocabulary
@@ -114,12 +116,15 @@ There is no single license for the whole repository. See [LICENSE](LICENSE) for 
 
 ## Cite
 
+Version 1.0.0 is archived on Zenodo: [10.5281/zenodo.25849316](https://doi.org/10.5281/zenodo.25849316). To cite the data set without naming a version, use [10.5281/zenodo.25849315](https://doi.org/10.5281/zenodo.25849315).
+
 ```bibtex
 @misc{yomi_japanese_reading_open_data_2027,
   author       = {{Yomi}},
   title        = {Yomi Japanese Reading Open Data},
   year         = {2027},
   version      = {1.0.0},
+  doi          = {10.5281/zenodo.25849316},
   howpublished = {\url{https://github.com/shing19/yomi-japanese-reading-open-data}}
 }
 ```
